@@ -1,4 +1,5 @@
 Taller patrón singleton. 
+~Juan José Burbano Bolaños. 
 
 En este caso, implementé el patrón singleton en un logger. Un objeto que envía loggs a la consola. 
 
@@ -57,6 +58,13 @@ Una vez hecho esto, hice el setValue en el logger número 1, y luego imprimí el
 Si ejecuto el código:
 
 ![Captura de pantalla 2024-08-19 204122](https://github.com/user-attachments/assets/dbdc563b-0251-4023-b21b-73515e1c335d)
+
+
+
+Adjunto capturas de pantalla del script completo: 
+
+![Captura de pantalla 2024-08-19 134612](https://github.com/user-attachments/assets/6afba42b-7505-43f5-8259-27f2cf2a5d92)
+![Captura de pantalla 2024-08-19 134659](https://github.com/user-attachments/assets/869966b0-26f7-42ee-ab41-4173d82883f6)
 
 
 
